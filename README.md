@@ -1,18 +1,13 @@
 # 106bombyx
 
-⚠️ **Avertissement : Ce projet est un projet réalisé dans le cadre du cursus Epitech. Toute réutilisation, copie ou plagiat de ce code à des fins d'évaluation est strictement interdite et vous expose à des sanctions (tricherie/plagiat avec la moulinette/norminette).**
+**⚠️ AVERTISSEMENT : Ce programme est un projet Epitech. Il est strictement interdit de le réutiliser, de le cloner ou de s'en inspirer pour un de vos rendus académiques sous peine de sanctions pour plagiat (cheat).**
 
-## Description
+## 📝 Description
 
 Le projet **106bombyx** est un programme mathématique modélisant le taux de croissance d'une population de papillons (les fameux *bombyx*). Il utilise une suite logistique pour simuler l'évolution de la population au fil de différentes générations. L'équation utilisée est la suivante : 
 `x_{i+1} = k * x_i * ((1000 - x_i) / 1000)`
 
-## Prérequis
-
-- **Python 3**
-- Utilitaire **Make**
-
-## Compilation (Installation)
+## 🛠️ Compilation
 
 Pour configurer le programme exécutable, utilisez `make` via le fichier `Makefile` inclus :
 
@@ -22,7 +17,7 @@ make
 
 Cela créera un fichier exécutable `106bombyx` à partir de `main.py`.
 
-## Utilisation
+## 🚀 Utilisation
 
 Le programme s'utilise de deux manières en ligne de commande :
 
@@ -56,3 +51,8 @@ Pour afficher l'aide du programme :
 ```bash
 ./106bombyx -h
 ```
+
+## ⚙️ ⚙️ Prérequis
+
+- **Python 3**
+- Utilitaire **Make**
